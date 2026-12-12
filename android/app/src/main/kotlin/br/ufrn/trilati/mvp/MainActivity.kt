@@ -1,4 +1,4 @@
-package br.ufrn.trilha_ti
+package br.ufrn.trilati.mvp
 
 import io.flutter.embedding.android.FlutterActivity
 

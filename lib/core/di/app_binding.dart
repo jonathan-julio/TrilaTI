@@ -12,6 +12,11 @@ import '../../features/pes/domain/repositories/pes_repository.dart';
 import '../../features/pes/domain/usecases/get_pes_areas.dart';
 import '../../features/pes/domain/usecases/has_completed_setup.dart';
 import '../../features/pes/domain/usecases/save_selected_pes_areas.dart';
+import '../../features/home/data/datasources/semester_local_datasource.dart';
+import '../../features/home/data/repositories/semester_repository_impl.dart';
+import '../../features/home/domain/repositories/semester_repository.dart';
+import '../../features/home/domain/usecases/get_semester_plan.dart';
+import '../../features/home/domain/usecases/save_semester_plan.dart';
 
 /// Dependências compartilhadas entre features, vivas durante todo o app.
 class AppBinding extends Bindings {
@@ -22,6 +27,12 @@ class AppBinding extends Bindings {
   @override
   void dependencies() {
     Get.put<SharedPreferences>(_prefs, permanent: true);
+    Get.put<SemesterRepository>(
+      SemesterRepositoryImpl(SemesterLocalDataSource(_prefs)),
+      permanent: true,
+    );
+    Get.put(GetSemesterPlan(Get.find<SemesterRepository>()), permanent: true);
+    Get.put(SaveSemesterPlan(Get.find<SemesterRepository>()), permanent: true);
     Get.put<AuthRepository>(
       AuthRepositoryImpl(AuthFakeDataSource()),
       permanent: true,

@@ -8,6 +8,8 @@ import '../../features/pes/presentation/controllers/setup_binding.dart';
 import '../../features/pes/presentation/pages/setup_page.dart';
 import '../../features/home/presentation/pages/home_page.dart';
 import '../../features/home/presentation/pages/semester_page.dart';
+import '../../features/home/domain/usecases/get_semester_plan.dart';
+import '../../features/home/domain/usecases/save_semester_plan.dart';
 import '../../features/curriculum/presentation/controllers/discipline_binding.dart';
 import '../../features/curriculum/presentation/pages/discipline_page.dart';
 import 'app_routes.dart';
@@ -36,7 +38,11 @@ abstract class AppPages {
     ),
     GetPage(
       name: AppRoutes.semester,
-      page: () => SemesterPage(controller: Get.find<HomeController>()),
+      page: () => SemesterPage(
+        controller: Get.find<HomeController>(),
+        getPlan: Get.find<GetSemesterPlan>(),
+        savePlan: Get.find<SaveSemesterPlan>(),
+      ),
     ),
   ];
 }

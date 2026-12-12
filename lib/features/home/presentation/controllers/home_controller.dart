@@ -13,10 +13,21 @@ import '../../../pes/domain/entities/pes_area.dart';
 import '../utils/course_metadata.dart';
 
 class HomeController extends GetxController {
-  HomeController(this._catalogRepository, this._progressRepository);
+  HomeController(
+    this._catalogRepository,
+    this._progressRepository, [
+    this._saveSelectedPesAreas,
+    this._prefs,
+  ]);
 
   final CatalogRepository _catalogRepository;
   final AcademicProgressRepository _progressRepository;
+  final SaveSelectedPesAreas? _saveSelectedPesAreas;
+  final SharedPreferences? _prefs;
+
+  SaveSelectedPesAreas get _saveSelected =>
+      _saveSelectedPesAreas ?? Get.find<SaveSelectedPesAreas>();
+  SharedPreferences get _preferences => _prefs ?? Get.find<SharedPreferences>();
   final currentTab = 0.obs;
   final catalog = Rxn<Catalog>();
   final query = ''.obs;
@@ -30,10 +41,10 @@ class HomeController extends GetxController {
   @override
   void onInit() {
     super.onInit();
-    final prefs = Get.find<SharedPreferences>();
-    final selectedIds = prefs.getStringList('selected_pes_area_ids');
-    final id = selectedIds?.firstOrNull ??
-        prefs.getString('selected_bti_emphasis') ??
+    final selectedIds = _preferences.getStringList('selected_pes_area_ids');
+    final id =
+        selectedIds?.firstOrNull ??
+        _preferences.getString('selected_bti_emphasis') ??
         'bti';
     emphasis.value = emphasisById(id);
     loadAcademicProgress();
@@ -45,7 +56,8 @@ class HomeController extends GetxController {
       academicStatuses.assignAll(_progressRepository.load());
       progressError.value = null;
     } catch (error) {
-      progressError.value = 'Não foi possível carregar o currículo acadêmico: $error';
+      progressError.value =
+          'Não foi possível carregar o currículo acadêmico: $error';
     }
   }
 
@@ -78,7 +90,9 @@ class HomeController extends GetxController {
 
   Future<void> _saveAcademicStatus(String key, AcademicStatus? status) async {
     if (progressError.value != null) {
-      throw StateError('Não é possível salvar enquanto o currículo não for carregado.');
+      throw StateError(
+        'Não é possível salvar enquanto o currículo não for carregado.',
+      );
     }
     if (isSavingProgress.value) {
       throw StateError('Aguarde o salvamento em andamento.');
@@ -101,7 +115,7 @@ class HomeController extends GetxController {
   void selectTab(int index) => currentTab.value = index;
 
   Future<void> changeEmphasis(Emphasis selection) async {
-    await Get.find<SaveSelectedPesAreas>()([selection.id]);
+    await _saveSelected([selection.id]);
     emphasis.value = selection;
   }
 
