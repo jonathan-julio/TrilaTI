@@ -57,19 +57,17 @@ class _SemesterPageState extends State<SemesterPage> {
     super.dispose();
   }
 
-  int get _scheduledCount => _currentSchedule
-      .whereType<Discipline>()
-      .map((item) => item.code)
-      .toSet()
-      .length;
+  Set<String> get _scheduledCodes => {
+    for (final schedule in _schedules)
+      for (final discipline in schedule.whereType<Discipline>())
+        discipline.code,
+  };
+
+  int get _scheduledCount => _scheduledCodes.length;
 
   int get _scheduledHours {
-    final codes = _currentSchedule
-        .whereType<Discipline>()
-        .map((item) => item.code)
-        .toSet();
     return _savedDisciplines
-        .where((discipline) => codes.contains(discipline.code))
+        .where((discipline) => _scheduledCodes.contains(discipline.code))
         .fold(0, (total, discipline) => total + discipline.hours);
   }
 

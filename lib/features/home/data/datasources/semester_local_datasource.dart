@@ -51,14 +51,16 @@ class SemesterLocalDataSource {
       if (decoded is! List) {
         throw const FormatException('Grades do semestre inválidas.');
       }
-      return [
-        for (final schedule in decoded)
-          if (schedule is List)
-            [
-              for (final code in schedule)
-                if (code is String) code,
-            ],
-      ];
+      final schedules = <List<String>>[];
+      for (final schedule in decoded) {
+        schedules.add(
+          schedule is List ? schedule.whereType<String>().toList() : <String>[],
+        );
+      }
+      while (schedules.length < _shiftCount) {
+        schedules.add(<String>[]);
+      }
+      return schedules;
     }
 
     final schedules = [

@@ -4,10 +4,12 @@ class SemesterPlan {
     required List<List<String>> scheduleCodesByShift,
     required this.shift,
     required this.selectedDisciplineCode,
-  }) : savedDisciplineCodes = List.unmodifiable(savedDisciplineCodes),
-       scheduleCodesByShift = List.unmodifiable([
+  }) : savedDisciplineCodes = List.unmodifiable(
+         savedDisciplineCodes.whereType<String>(),
+       ),
+       scheduleCodesByShift = List.unmodifiable(<List<String>>[
          for (final schedule in scheduleCodesByShift)
-           List.unmodifiable(schedule),
+           List.unmodifiable(schedule.whereType<String>()),
        ]);
 
   final List<String> savedDisciplineCodes;
