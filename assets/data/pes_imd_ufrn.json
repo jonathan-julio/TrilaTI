@@ -1,0 +1,458 @@
+{
+  "instituicao": "UFRN",
+  "unidade": "IMD",
+  "programa": "Programa de Estudos Secundários (PES)",
+  "fonte": "https://www.imd.ufrn.br/portal/ensino/pes",
+  "dataConsulta": "2026-12-08",
+  "gradesCurriculares": [
+    {
+      "id": "jogos_digitais",
+      "nome": "Jogos Digitais",
+      "cargaHorariaMinima": 360,
+      "cargaHorariaObrigatoria": 120,
+      "cargaHorariaOptativaMinima": 240,
+      "componentesCurriculares": [
+        {
+          "codigo": "IMD0801",
+          "nome": "Mecânicas e Balanceamento de Jogos",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OBRIGATORIA"
+        },
+        {
+          "codigo": "IMD0811",
+          "nome": "Motores de Jogos Digitais",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OBRIGATORIA"
+        },
+        {
+          "codigo": "IMD0802",
+          "nome": "Design de Níveis de Jogos",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0521",
+          "nome": "Fundamentos de Jogos Digitais",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0821",
+          "nome": "Técnicas Avançadas para Motores de Jogos Digitais",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0812",
+          "nome": "Jogos em Rede Multiusuários",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "DIM0126",
+          "nome": "Inteligência Artificial para Jogos I",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0814",
+          "nome": "Inteligência Artificial para Jogos II",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0803",
+          "nome": "Jogos Sérios e Simulações",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0522",
+          "nome": "Jogos Digitais como Ferramenta Pedagógica",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0813",
+          "nome": "Projeto Integrado de Produção de Jogos",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "MUS5000",
+          "nome": "Áudio e Trilhas Sonoras para Jogos",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0280",
+          "nome": "Tópicos Especiais em Produção de Jogos Digitais “A”",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0281",
+          "nome": "Tópicos Especiais em Produção de Jogos Digitais “B”",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0282",
+          "nome": "Tópicos Especiais em Produção de Jogos Digitais “C”",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0283",
+          "nome": "Tópicos Especiais em Produção de Jogos Digitais “D”",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0284",
+          "nome": "Tópicos Especiais em Produção de Jogos Digitais “E”",
+          "cargaHoraria": 30,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0285",
+          "nome": "Tópicos Especiais em Produção de Jogos Digitais “F”",
+          "cargaHoraria": 30,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        }
+      ]
+    },
+    {
+      "id": "internet_das_coisas",
+      "nome": "Internet das Coisas",
+      "cargaHorariaMinima": 300,
+      "cargaHorariaObrigatoria": 180,
+      "cargaHorariaOptativaMinima": 120,
+      "componentesCurriculares": [
+        {
+          "codigo": "IMD0902",
+          "nome": "Introdução a Internet das Coisas",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OBRIGATORIA"
+        },
+        {
+          "codigo": "IMD0904",
+          "nome": "Plataformas de Hardware para Internet das Coisas",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OBRIGATORIA"
+        },
+        {
+          "codigo": "IMD0907",
+          "nome": "Tecnologias de Comunicação para Internet das Coisas",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OBRIGATORIA"
+        },
+        {
+          "codigo": "IMD1151",
+          "nome": "Ciência de Dados",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0911",
+          "nome": "Aplicações em Internet das Coisas",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0912",
+          "nome": "Metodologia de Projeto de IoT",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0910",
+          "nome": "Segurança e Privacidade em Internet das Coisas",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0908",
+          "nome": "Computação Elástica para Internet das Coisas",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0913",
+          "nome": "Blockchain e Aplicações Descentralizadas",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0296",
+          "nome": "Projeto de IoT",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0297",
+          "nome": "CCNA1 - Introduction to Networks",
+          "cargaHoraria": 30,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0298",
+          "nome": "CCNA2 - Switching, Routing, and Wireless Essentials",
+          "cargaHoraria": 30,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0299",
+          "nome": "CCNA3 - Enterprise Networking, Security, and Automation",
+          "cargaHoraria": 30,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0289",
+          "nome": "Fundamentos de Eletrônica para IoT",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD3002",
+          "nome": "Aprendizado de Máquina Supervisionado",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD3003",
+          "nome": "Aprendizado de Máquina Não-Supervisionado",
+          "cargaHoraria": 30,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0290",
+          "nome": "Tópicos Especiais em Internet das Coisas “A”",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0291",
+          "nome": "Tópicos Especiais em Internet das Coisas “B”",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0292",
+          "nome": "Tópicos Especiais em Internet das Coisas “C”",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0293",
+          "nome": "Tópicos Especiais em Internet das Coisas “D”",
+          "cargaHoraria": 60,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0294",
+          "nome": "Tópicos Especiais em Internet das Coisas “E”",
+          "cargaHoraria": 30,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        },
+        {
+          "codigo": "IMD0295",
+          "nome": "Tópicos Especiais em Internet das Coisas “F”",
+          "cargaHoraria": 30,
+          "nivel": "GRADUACAO",
+          "tipo": "OPTATIVA"
+        }
+      ]
+    },
+    {
+      "id": "informatica_educacional",
+          "nome": "Informática Educacional",
+          "cargaHorariaMinima": 300,
+          "cargaHorariaObrigatoria": 120,
+          "cargaHorariaOptativaMinima": 180,
+          "componentesCurriculares": [
+            {"codigo": "IMD0523", "nome": "Tecnologias Educacionais", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OBRIGATORIA"},
+            {"codigo": "IMD0531", "nome": "Práticas Educacionais Inovadoras com Tecnologias Digitais", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OBRIGATORIA"},
+            {"codigo": "IMD0522", "nome": "Jogos Digitais como Ferramenta Pedagógica", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0502", "nome": "Processo de Desenvolvimento de Software Educacional", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0524", "nome": "Educação a Distância", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0501", "nome": "Fundamentos Pedagógicos para Informática Educacional", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0506", "nome": "Sistemas Colaborativos de Apoio à Aprendizagem", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0511", "nome": "Inteligência Artificial Aplicada a Educação", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0530", "nome": "Software Livre, Educação e Cultura", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0525", "nome": "Análise Computacional da Aprendizagem", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0526", "nome": "Avaliação de Software Educacional", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0532", "nome": "Multimídia Educacional", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0533", "nome": "Mídia-Educação", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0534", "nome": "Estatísticas Educacionais e Indicadores", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0250", "nome": "Tópicos Especiais em Informática Educacional “A”", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0251", "nome": "Tópicos Especiais em Informática Educacional “B”", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0252", "nome": "Tópicos Especiais em Informática Educacional “C”", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0253", "nome": "Tópicos Especiais em Informática Educacional “D”", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0254", "nome": "Tópicos Especiais em Informática Educacional “E”", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0255", "nome": "Tópicos Especiais em Informática Educacional “F”", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "ITE0001", "nome": "Fundamentos das Tecnologias Educacionais", "cargaHoraria": 45, "nivel": "POS_GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "ITE0002", "nome": "Metodologias Inovadoras de Ensino e Aprendizagem", "cargaHoraria": 45, "nivel": "POS_GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "ITE0004", "nome": "Raciocínio Lógico e Resolução de Problemas", "cargaHoraria": 45, "nivel": "POS_GRADUACAO", "tipo": "OPTATIVA"}
+          ]
+        },
+        {
+          "id": "bioinformatica",
+          "nome": "Bioinformática",
+          "cargaHorariaMinima": 360,
+          "cargaHorariaObrigatoria": 300,
+          "cargaHorariaOptativaMinima": 60,
+          "componentesCurriculares": [
+            {"codigo": "ICE1024", "nome": "Fundamentos de Bioinformática", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OBRIGATORIA"},
+            {"codigo": "IMD0605", "nome": "Seminários de Bioinformática", "cargaHoraria": 30, "nivel": "GRADUACAO", "tipo": "OBRIGATORIA"},
+            {"codigo": "DBQ0048", "nome": "Fundamentos de Bioquímica e Biologia Molecular", "cargaHoraria": 90, "nivel": "GRADUACAO", "tipo": "OBRIGATORIA"},
+            {"codigo": "ICE1047", "nome": "Fundamentos de Genética e Evolução", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OBRIGATORIA"},
+            {"codigo": "IMD0609", "nome": "Programação para Bioinformática", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OBRIGATORIA"},
+            {"codigo": "IMD0607", "nome": "Modelagem e Simulação Computacional", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "DBQ0044", "nome": "Introdução a Biologia de Sistemas", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "DBQ0050", "nome": "Bioinformática Estrutural", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0601", "nome": "Bioestatística", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0610", "nome": "Métodos de Bioinformática para Análise de Sequências Biológicas", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0611", "nome": "Aprendizado de Máquina em Bioinformática", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0260", "nome": "Tópicos Especiais em Bioinformática “A”", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0261", "nome": "Tópicos Especiais em Bioinformática “B”", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0262", "nome": "Tópicos Especiais em Bioinformática “C”", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0263", "nome": "Tópicos Especiais em Bioinformática “D”", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0264", "nome": "Tópicos Especiais em Bioinformática “E”", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0265", "nome": "Tópicos Especiais em Bioinformática “F”", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"}
+          ]
+        },
+        {
+          "id": "ciencia_de_dados",
+          "nome": "Ciência de Dados",
+          "cargaHorariaMinima": 300,
+          "cargaHorariaObrigatoria": 60,
+          "cargaHorariaOptativaMinima": 240,
+          "componentesCurriculares": [
+            {"codigo": "IMD1151", "nome": "Ciência de Dados", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OBRIGATORIA"},
+            {"codigo": "IMD1112", "nome": "Ética e Dados", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1113", "nome": "Probabilidade e Inferência", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1153", "nome": "Análise Visual dos Dados", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1154", "nome": "Modelagem Estatística dos Dados", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1155", "nome": "Análise de Redes", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1130", "nome": "Banco de Dados NoSQL", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1117", "nome": "Álgebra Computacional", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1131", "nome": "Projeto de Análise de Dados", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1132", "nome": "Inteligência de Negócios", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD3002", "nome": "Aprendizado de Máquina Supervisionado", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD3003", "nome": "Aprendizado de Máquina Não-Supervisionado", "cargaHoraria": 30, "nivel": "GRADUACAO", "tipo": "OBRIGATORIA"},
+            {"codigo": "IMD1120", "nome": "Tópicos Especiais em Ciência de Dados “A”", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1121", "nome": "Tópicos Especiais em Ciência de Dados “B”", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1122", "nome": "Tópicos Especiais em Ciência de Dados “C”", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1123", "nome": "Tópicos Especiais em Ciência de Dados “D”", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1124", "nome": "Tópicos Especiais em Ciência de Dados “E”", "cargaHoraria": 30, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1125", "nome": "Tópicos Especiais em Ciência de Dados “F”", "cargaHoraria": 30, "nivel": "GRADUACAO", "tipo": "OPTATIVA"}
+          ]
+        },
+        {
+          "id": "inteligencia_artificial",
+          "nome": "Inteligência Artificial",
+          "cargaHorariaMinima": 360,
+          "cargaHorariaObrigatoria": 120,
+          "cargaHorariaOptativaMinima": 240,
+          "componentesCurriculares": [
+            {"codigo": "IMD3002", "nome": "Aprendizado de Máquina Supervisionado", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OBRIGATORIA"},
+            {"codigo": "IMD1114", "nome": "Aprendizado Profundo", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OBRIGATORIA"},
+            {"codigo": "IMD3003", "nome": "Aprendizado de Máquina Não-Supervisionado", "cargaHoraria": 30, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1112", "nome": "Ética e Dados", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1113", "nome": "Probabilidade e Inferência", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1103", "nome": "Aprendizado por Reforço", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1107", "nome": "Processamento de Linguagem Natural", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1108", "nome": "Visão Computacional", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1115", "nome": "Processamento Digital de Imagem", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1116", "nome": "Computação de Alto Desempenho", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1117", "nome": "Álgebra Computacional", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0607", "nome": "Modelagem e Simulação Computacional", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "DIM0126", "nome": "Inteligência Artificial para Jogos I", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0814", "nome": "Inteligência Artificial para Jogos II", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD0511", "nome": "Inteligência Artificial Aplicada a Educação", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1152", "nome": "Coleta e Raspagem de Dados", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD3004", "nome": "IA Generativa", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD3005", "nome": "MLOps", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "DIM0613", "nome": "Inteligência Artificial", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1133", "nome": "Aprendizado de Máquina Aplicado ao Mercado Financeiro", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1309", "nome": "Transformação Digital", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD3011", "nome": "Datacentric AI", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1120", "nome": "Tópicos Especiais em Inteligência Artificial “A”", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1121", "nome": "Tópicos Especiais em Inteligência Artificial “B”", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1122", "nome": "Tópicos Especiais em Inteligência Artificial “C”", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1123", "nome": "Tópicos Especiais em Inteligência Artificial “D”", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1124", "nome": "Tópicos Especiais em Inteligência Artificial “E”", "cargaHoraria": 30, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1125", "nome": "Tópicos Especiais em Inteligência Artificial “F”", "cargaHoraria": 30, "nivel": "GRADUACAO", "tipo": "OPTATIVA"}
+          ]
+        },
+        {
+          "id": "inovacao_empreendedorismo",
+          "nome": "Inovação e Empreendedorismo",
+          "cargaHorariaMinima": 300,
+          "cargaHorariaObrigatoria": 120,
+          "cargaHorariaOptativaMinima": 180,
+          "componentesCurriculares": [
+            {"codigo": "IMD1301", "nome": "Empreendedorismo e Formação empreendedora", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OBRIGATORIA"},
+            {"codigo": "IMD1307", "nome": "Lançamento de startups I", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OBRIGATORIA"},
+            {"codigo": "IMD1303", "nome": "Estudos de mercado", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1305", "nome": "Gestão da inovação e atração de capital", "cargaHoraria": 30, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1306", "nome": "Gestão de projetos e metodologias ágeis", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1308", "nome": "Lançamento de startups II", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1151", "nome": "Ciência de Dados", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1321", "nome": "Proteção intelectual", "cargaHoraria": 30, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1309", "nome": "Transformação digital", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "ECT1564", "nome": "Gestão estratégica", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1318", "nome": "Sistema de Desenvolvimento de Produtos", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1319", "nome": "Gestão de Desenvolvimento de Serviços", "cargaHoraria": 30, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1320", "nome": "Processo criativo", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1317", "nome": "Marketing Digital", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1310", "nome": "Tópicos Especiais em Inovação e Empreendedorismo “A”", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1311", "nome": "Tópicos Especiais em Inovação e Empreendedorismo “B”", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1312", "nome": "Tópicos Especiais em Inovação e Empreendedorismo “C”", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1313", "nome": "Tópicos Especiais em Inovação e Empreendedorismo “D”", "cargaHoraria": 60, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1314", "nome": "Tópicos Especiais em Inovação e Empreendedorismo “E”", "cargaHoraria": 30, "nivel": "GRADUACAO", "tipo": "OPTATIVA"},
+            {"codigo": "IMD1315", "nome": "Tópicos Especiais em Inovação e Empreendedorismo “F”", "cargaHoraria": 30, "nivel": "GRADUACAO", "tipo": "OPTATIVA"}
+          ]
+        }
+  ]
+}

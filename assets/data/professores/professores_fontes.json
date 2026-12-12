@@ -1,0 +1,916 @@
+{
+  "criterio": "Lista nominal do protótipo. Vínculos históricos do levantamento SIGAA anterior e fichas do Portal das Disciplinas. Não comprova oferta atual ou histórico completo. Listas vazias indicam vínculo não encontrado no catálogo, não ausência de vínculo.",
+  "totalRegistrosHTML": 71,
+  "totalNomes": 70,
+  "registroExcluido": "Indefinido",
+  "totalConfirmados": 66,
+  "totalPendentes": 4,
+  "totalVinculos": 236,
+  "fontesPorProfessor": {
+    "prof_663fd244d2e93397": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=2149456",
+      "https://metropoledigital.ufrn.br/portal/noticias/7372/portal-das-disciplinas-do-bti-amplia-n%C3%BAmero-de-componentes-catalogados",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=6",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=8",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=10"
+    ],
+    "prof_2f901f6046f95c14": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=2140866",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=6",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=7"
+    ],
+    "prof_932d30602b07a61c": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=2645969",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=4",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=5"
+    ],
+    "prof_4e7a454813538b3b": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=1013173",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=3",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=6",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=7"
+    ],
+    "prof_a3b92ec8eb0965b5": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=1458979",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=4"
+    ],
+    "prof_b5579480537173b7": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=1885001",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=8"
+    ],
+    "prof_1b48640c4c3873d6": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=2276280",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=3"
+    ],
+    "prof_ce764d45c338745b": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=1323598"
+    ],
+    "prof_940dd0eac35ff32a": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=1669545",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=8"
+    ],
+    "prof_d498a9e95dcaa85a": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=1671962",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=8"
+    ],
+    "prof_27ab369b40181745": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=2274774"
+    ],
+    "prof_58e8c0b6fbfaed95": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=2164809",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=3",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=10"
+    ],
+    "prof_200e439c00c02c2c": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=2316877",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=7"
+    ],
+    "prof_83101f907f5ee22b": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=1775264",
+      "https://portaldasdisciplinas.imd.ufrn.br/",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=2",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=3",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=6"
+    ],
+    "prof_5a75e4a5fb26a533": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=1241170",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=6"
+    ],
+    "prof_09a6f0ff2b812772": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=2885481",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=4"
+    ],
+    "prof_d0e528e253b06685": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=1362181",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=4",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=5",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=9"
+    ],
+    "prof_651847ec44f1a06e": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=2180207",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=3"
+    ],
+    "prof_feab39881a68c8ed": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=1149392"
+    ],
+    "prof_2a9f462ec1c3bc48": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=3374361",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=3"
+    ],
+    "prof_81c3d0ea7a5046c7": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=2170415",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=11"
+    ],
+    "prof_d31c7d59ea46866c": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=3496898",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=3"
+    ],
+    "prof_de4d2dfeb906a8b0": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=4351681",
+      "https://portaldasdisciplinas.imd.ufrn.br/"
+    ],
+    "prof_30e3e88b2ad8f8dc": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=2859562",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=2",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=8"
+    ],
+    "prof_2d59d2b569cef81d": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=1066675",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=5",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=9"
+    ],
+    "prof_c488e405423c8590": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=2916579",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=9"
+    ],
+    "prof_828f37b1576ce567": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=3338879",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=2",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=7",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=11"
+    ],
+    "prof_7fd1867c01a0607f": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=3884005",
+      "https://portaldasdisciplinas.imd.ufrn.br/",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=4"
+    ],
+    "prof_fced7b81ad199658": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=1874895"
+    ],
+    "prof_eac4755f3fbb3f7c": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=3063244",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=2",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=9",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=10"
+    ],
+    "prof_0f20470b3ff421ae": [
+      "https://portaldasdisciplinas.imd.ufrn.br/",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=2",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=11"
+    ],
+    "prof_c4d039f8a29d6737": [
+      "https://portaldasdisciplinas.imd.ufrn.br/",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=2"
+    ],
+    "prof_54f9d9d1145d4b6b": [
+      "https://portaldasdisciplinas.imd.ufrn.br/",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=7",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=9"
+    ],
+    "prof_92f625948bedaf0c": [
+      "https://portaldasdisciplinas.imd.ufrn.br/",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=2",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=4",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=5",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=11"
+    ],
+    "prof_b40fa0fe18cdc622": [
+      "https://portaldasdisciplinas.imd.ufrn.br/",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=6",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=8",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=10"
+    ],
+    "prof_008863700b05a398": [
+      "https://portaldasdisciplinas.imd.ufrn.br/"
+    ],
+    "prof_5ea20513c5628104": [
+      "https://portaldasdisciplinas.imd.ufrn.br/"
+    ],
+    "prof_ec4e8434fb7866e6": [
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=2",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=5",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=7"
+    ],
+    "prof_81b099ba2946455a": [
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=2"
+    ],
+    "prof_2c7118eb5c3dfc5d": [
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=3"
+    ],
+    "prof_8a2fcce3208b12bf": [
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=4"
+    ],
+    "prof_1f0db5e73ca5e6d7": [
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=4"
+    ],
+    "prof_fc6e738575ec27f7": [
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=4",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=6",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=8"
+    ],
+    "prof_1056350dff230f2a": [
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=4"
+    ],
+    "prof_6b2b5db5197a8490": [
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=4",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=7"
+    ],
+    "prof_9b68761ff5caed39": [
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=5"
+    ],
+    "prof_560b981afceead28": [
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=5"
+    ],
+    "prof_76365609fad7381e": [
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=6"
+    ],
+    "prof_8a60b50b71449ba5": [
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=6"
+    ],
+    "prof_32d2c04969f1f712": [
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=6"
+    ],
+    "prof_3c46282f471db850": [
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=6"
+    ],
+    "prof_27834ec7378b4637": [
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=7"
+    ],
+    "prof_bfa47f0826c9723c": [
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=8"
+    ],
+    "prof_0e1b132330b71595": [
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=8",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=10"
+    ],
+    "prof_16fff4e1555da912": [
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=8"
+    ],
+    "prof_68a63dce21ae216b": [
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=8"
+    ],
+    "prof_9786764d6bbf552f": [
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=9",
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=10"
+    ],
+    "prof_b0bb2d7c228cb7b3": [
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=9"
+    ],
+    "prof_b0874fac2961471c": [
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=10"
+    ],
+    "prof_76cc9c7f2096b934": [
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=10"
+    ],
+    "prof_fe992450dd06f8c2": [
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=10"
+    ],
+    "prof_1f7c84c4b35cb177": [
+      "https://portaldasdisciplinas.imd.ufrn.br/?page=11"
+    ],
+    "prof_e395234afec7793b": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=2510306"
+    ],
+    "prof_4462c27406ee56c7": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=3492344"
+    ],
+    "prof_231dae30ea81c331": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=1845280"
+    ],
+    "prof_511705fb5e9d2963": [
+      "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=1507794"
+    ]
+  },
+  "aliases": {
+    "iris linhares pimenta": "iris linhares pimenta gurgel",
+    "jorge estefano de santana souza": "jorge estefano santana de souza"
+  },
+  "limitacao": "Históricos incompletos e alguns inacessíveis. Não representa necessariamente as turmas atuais.",
+  "catalogo": "disciplinas.json do pacote anterior",
+  "vinculosPortalDisciplinas": [
+    {
+      "professorId": "prof_0f20470b3ff421ae",
+      "disciplinaId": "IMD1002",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_c4d039f8a29d6737",
+      "disciplinaId": "IMD1002",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_54f9d9d1145d4b6b",
+      "disciplinaId": "IMD1002",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_92f625948bedaf0c",
+      "disciplinaId": "IMD1002",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_b40fa0fe18cdc622",
+      "disciplinaId": "IMD0525",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_7fd1867c01a0607f",
+      "disciplinaId": "IMD1155",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_7fd1867c01a0607f",
+      "disciplinaId": "IMD1114",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_de4d2dfeb906a8b0",
+      "disciplinaId": "IMD0401",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_008863700b05a398",
+      "disciplinaId": "IMD0401",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_5ea20513c5628104",
+      "disciplinaId": "IMD0401",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_83101f907f5ee22b",
+      "disciplinaId": "IMD1130",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_83101f907f5ee22b",
+      "disciplinaId": "IMD1130",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=2",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_eac4755f3fbb3f7c",
+      "disciplinaId": "IMD0601",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=2",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_828f37b1576ce567",
+      "disciplinaId": "IMD0024",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=2",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_0f20470b3ff421ae",
+      "disciplinaId": "IMD0024",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=2",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_ec4e8434fb7866e6",
+      "disciplinaId": "IMD0024",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=2",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_c4d039f8a29d6737",
+      "disciplinaId": "IMD0024",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=2",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_92f625948bedaf0c",
+      "disciplinaId": "IMD0024",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=2",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_81b099ba2946455a",
+      "disciplinaId": "MAT0345",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=2",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_30e3e88b2ad8f8dc",
+      "disciplinaId": "IMD1151",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=2",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_eac4755f3fbb3f7c",
+      "disciplinaId": "IMD1151",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=2",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_83101f907f5ee22b",
+      "disciplinaId": "IMD0409",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=3",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_2a9f462ec1c3bc48",
+      "disciplinaId": "IMD0409",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=3",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_651847ec44f1a06e",
+      "disciplinaId": "IMD0509",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=3",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_2a9f462ec1c3bc48",
+      "disciplinaId": "IMD0509",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=3",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_d31c7d59ea46866c",
+      "disciplinaId": "IMD0802",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=3",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_4e7a454813538b3b",
+      "disciplinaId": "IMD0802",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=3",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_58e8c0b6fbfaed95",
+      "disciplinaId": "IMD0524",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=3",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_1b48640c4c3873d6",
+      "disciplinaId": "IMD0029",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=3",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_2c7118eb5c3dfc5d",
+      "disciplinaId": "IMD0029",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=3",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_09a6f0ff2b812772",
+      "disciplinaId": "IMD1303",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=4",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_8a2fcce3208b12bf",
+      "disciplinaId": "IMD1112",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=4",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_d0e528e253b06685",
+      "disciplinaId": "IMD1112",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=4",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_1f0db5e73ca5e6d7",
+      "disciplinaId": "IMD1112",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=4",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_a3b92ec8eb0965b5",
+      "disciplinaId": "IMD1112",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=4",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_fc6e738575ec27f7",
+      "disciplinaId": "IMD0521",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=4",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_932d30602b07a61c",
+      "disciplinaId": "IMD0028",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=4",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_7fd1867c01a0607f",
+      "disciplinaId": "IMD0028",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=4",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_1056350dff230f2a",
+      "disciplinaId": "IMD0028",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=4",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_92f625948bedaf0c",
+      "disciplinaId": "IMD0038",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=4",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_6b2b5db5197a8490",
+      "disciplinaId": "IMD0038",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=4",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_932d30602b07a61c",
+      "disciplinaId": "IMD1003",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=5",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_92f625948bedaf0c",
+      "disciplinaId": "IMD1003",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=5",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_ec4e8434fb7866e6",
+      "disciplinaId": "IMD1003",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=5",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_2d59d2b569cef81d",
+      "disciplinaId": "IMD0212",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=5",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_9b68761ff5caed39",
+      "disciplinaId": "IMD0511",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=5",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_d0e528e253b06685",
+      "disciplinaId": "IMD0511",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=5",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_560b981afceead28",
+      "disciplinaId": "IMD0511",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=5",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_5a75e4a5fb26a533",
+      "disciplinaId": "IMD0902",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=6",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_663fd244d2e93397",
+      "disciplinaId": "IMD0902",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=6",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_76365609fad7381e",
+      "disciplinaId": "IMD1012",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=6",
+      "criterio": "Título do portal e código da estrutura BTI 2019; existe também IMD0012 no catálogo, não associado sem confirmação."
+    },
+    {
+      "professorId": "prof_4e7a454813538b3b",
+      "disciplinaId": "IMD1012",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=6",
+      "criterio": "Título do portal e código da estrutura BTI 2019; existe também IMD0012 no catálogo, não associado sem confirmação."
+    },
+    {
+      "professorId": "prof_8a60b50b71449ba5",
+      "disciplinaId": "IMD1012",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=6",
+      "criterio": "Título do portal e código da estrutura BTI 2019; existe também IMD0012 no catálogo, não associado sem confirmação."
+    },
+    {
+      "professorId": "prof_83101f907f5ee22b",
+      "disciplinaId": "IMD1012",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=6",
+      "criterio": "Título do portal e código da estrutura BTI 2019; existe também IMD0012 no catálogo, não associado sem confirmação."
+    },
+    {
+      "professorId": "prof_32d2c04969f1f712",
+      "disciplinaId": "IMD1012",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=6",
+      "criterio": "Título do portal e código da estrutura BTI 2019; existe também IMD0012 no catálogo, não associado sem confirmação."
+    },
+    {
+      "professorId": "prof_fc6e738575ec27f7",
+      "disciplinaId": "IMD0522",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=6",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_2f901f6046f95c14",
+      "disciplinaId": "IMD0803",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=6",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_3c46282f471db850",
+      "disciplinaId": "IMD1307",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=6",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_b40fa0fe18cdc622",
+      "disciplinaId": "IMD0503",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=6",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_200e439c00c02c2c",
+      "disciplinaId": "IMD0030",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=7",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_27834ec7378b4637",
+      "disciplinaId": "IMD1001",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=7",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_ec4e8434fb7866e6",
+      "disciplinaId": "IMD1001",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=7",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_828f37b1576ce567",
+      "disciplinaId": "IMD1001",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=7",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_54f9d9d1145d4b6b",
+      "disciplinaId": "IMD1001",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=7",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_6b2b5db5197a8490",
+      "disciplinaId": "IMD1001",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=7",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_4e7a454813538b3b",
+      "disciplinaId": "IMD0801",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=7",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_2f901f6046f95c14",
+      "disciplinaId": "IMD0811",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=7",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_d498a9e95dcaa85a",
+      "disciplinaId": "IMD1004",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=8",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_bfa47f0826c9723c",
+      "disciplinaId": "IMD1004",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=8",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_b5579480537173b7",
+      "disciplinaId": "IMD1004",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=8",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_940dd0eac35ff32a",
+      "disciplinaId": "IMD1004",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=8",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_b40fa0fe18cdc622",
+      "disciplinaId": "IMD1004",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=8",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_30e3e88b2ad8f8dc",
+      "disciplinaId": "IMD1004",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=8",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_0e1b132330b71595",
+      "disciplinaId": "IMD1004",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=8",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_663fd244d2e93397",
+      "disciplinaId": "IMD1004",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=8",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_fc6e738575ec27f7",
+      "disciplinaId": "IMD1004",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=8",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_16fff4e1555da912",
+      "disciplinaId": "IMD1004",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=8",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_68a63dce21ae216b",
+      "disciplinaId": "IMD0017",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=8",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_c488e405423c8590",
+      "disciplinaId": "IMD0017",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=9",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_9786764d6bbf552f",
+      "disciplinaId": "IMD0017",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=9",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_9786764d6bbf552f",
+      "disciplinaId": "IMD0027",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=9",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_2d59d2b569cef81d",
+      "disciplinaId": "IMD0018",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=9",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_d0e528e253b06685",
+      "disciplinaId": "IMD0033",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=9",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_54f9d9d1145d4b6b",
+      "disciplinaId": "IMD0033",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=9",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_eac4755f3fbb3f7c",
+      "disciplinaId": "IMD0033",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=9",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_b0bb2d7c228cb7b3",
+      "disciplinaId": "IMD0043",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=9",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_b0874fac2961471c",
+      "disciplinaId": "IMD0043",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=10",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_663fd244d2e93397",
+      "disciplinaId": "IMD0043",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=10",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_76cc9c7f2096b934",
+      "disciplinaId": "DIM0421",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=10",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_58e8c0b6fbfaed95",
+      "disciplinaId": "IMD0504",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=10",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_eac4755f3fbb3f7c",
+      "disciplinaId": "IMD0605",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=10",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_0e1b132330b71595",
+      "disciplinaId": "IMD0530",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=10",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_b40fa0fe18cdc622",
+      "disciplinaId": "IMD0020",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=10",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_58e8c0b6fbfaed95",
+      "disciplinaId": "IMD0020",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=10",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_9786764d6bbf552f",
+      "disciplinaId": "IMD0020",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=10",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_fe992450dd06f8c2",
+      "disciplinaId": "IMD0907",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=10",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_81c3d0ea7a5046c7",
+      "disciplinaId": "IMD0260",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=11",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_1f7c84c4b35cb177",
+      "disciplinaId": "DIM0410",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=11",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_828f37b1576ce567",
+      "disciplinaId": "IMD0034",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=11",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_0f20470b3ff421ae",
+      "disciplinaId": "IMD0034",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=11",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    },
+    {
+      "professorId": "prof_92f625948bedaf0c",
+      "disciplinaId": "IMD0034",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=11",
+      "criterio": "Professor apresentado na ficha da disciplina; correspondência de título e setor com catálogo."
+    }
+  ],
+  "totalDisciplinasComProfessor": 125,
+  "limitacaoPortal": "As ofertas históricas são carregadas dinamicamente e não ficaram acessíveis. Títulos ausentes ou ambíguos no catálogo não foram adicionados, exceto ITP associado ao código da grade BTI 2019 (documentado).",
+  "pendenciasComFichaPortal": [
+    {
+      "nome": "Alana Driziê Gonzatti dos Santos",
+      "disciplinaPortal": "Prática de Leitura e Escrita II (ECT)",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=8",
+      "motivo": "Código ECT não consta no catálogo; não equivale automaticamente ao IMD0027."
+    },
+    {
+      "nome": "Gláucio Bezerra Brandão",
+      "disciplinaPortal": "Startup Tecnológica II (ECT)",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=10",
+      "motivo": "Componente ECT não consta no catálogo."
+    },
+    {
+      "nome": "Leandro Ibiapina Bevilaqua",
+      "disciplinaPortal": "Pré-Cálculo (ECT2101)",
+      "fonte": "https://sigaa.ufrn.br/sigaa/public/docente/disciplinas.jsf?siape=1879244",
+      "motivo": "Código não consta no catálogo; nenhuma correspondência comprovada."
+    },
+    {
+      "nome": "Marconi Camara Rodrigues",
+      "disciplinaPortal": "Lógica de Programação (ECT)",
+      "fonte": "https://portaldasdisciplinas.imd.ufrn.br/?page=7",
+      "motivo": "Componente ECT não consta no catálogo."
+    }
+  ]
+}

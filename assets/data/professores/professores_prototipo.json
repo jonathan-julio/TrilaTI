@@ -1,0 +1,654 @@
+[
+  {
+    "id": "prof_9b68761ff5caed39",
+    "nome": "Adelson Dias de Araújo Júnior",
+    "disciplinas": [
+      "IMD0511"
+    ]
+  },
+  {
+    "id": "prof_560b981afceead28",
+    "nome": "Adja Ferreira de Andrade",
+    "disciplinas": [
+      "IMD0511"
+    ]
+  },
+  {
+    "id": "prof_43b200ea51ca580a",
+    "nome": "Alana Driziê Gonzatti dos Santos",
+    "disciplinas": []
+  },
+  {
+    "id": "prof_663fd244d2e93397",
+    "nome": "Aluízio Ferreira da Rocha Neto",
+    "disciplinas": [
+      "IMD0030",
+      "IMD0043",
+      "IMD0704",
+      "IMD0708",
+      "IMD0725",
+      "IMD0902",
+      "IMD0911",
+      "IMD1004",
+      "IMD1012"
+    ]
+  },
+  {
+    "id": "prof_2f901f6046f95c14",
+    "nome": "Alyson Matheus de Carvalho Souza",
+    "disciplinas": [
+      "DIM0532",
+      "IMD0019",
+      "IMD0282",
+      "IMD0284",
+      "IMD0285",
+      "IMD0521",
+      "IMD0803",
+      "IMD0811"
+    ]
+  },
+  {
+    "id": "prof_1f0db5e73ca5e6d7",
+    "nome": "Ana Tázia Patrício De Melo Cardoso",
+    "disciplinas": [
+      "IMD1112"
+    ]
+  },
+  {
+    "id": "prof_76cc9c7f2096b934",
+    "nome": "Anderson Claudino Rodrigues da Silva",
+    "disciplinas": [
+      "DIM0421"
+    ]
+  },
+  {
+    "id": "prof_932d30602b07a61c",
+    "nome": "Anderson Paiva Cruz",
+    "disciplinas": [
+      "DIM0098",
+      "DIM0152",
+      "DIM0155",
+      "DIM0610",
+      "IMD0028",
+      "IMD0038",
+      "IMD0106",
+      "IMD0108",
+      "IMD0822",
+      "IMD1003"
+    ]
+  },
+  {
+    "id": "prof_bfa47f0826c9723c",
+    "nome": "Andre Mauricio Cunha Campos",
+    "disciplinas": [
+      "IMD1004"
+    ]
+  },
+  {
+    "id": "prof_4e7a454813538b3b",
+    "nome": "André Luiz de Souza Brito",
+    "disciplinas": [
+      "IMD0280",
+      "IMD0801",
+      "IMD0802",
+      "IMD1012"
+    ]
+  },
+  {
+    "id": "prof_a3b92ec8eb0965b5",
+    "nome": "André Luís Fonseca Faustino",
+    "disciplinas": [
+      "IMD1112",
+      "IMD1151"
+    ]
+  },
+  {
+    "id": "prof_b5579480537173b7",
+    "nome": "Anna Giselle Camara Dantas Ribeiro Rodrigues",
+    "disciplinas": [
+      "IMD0404",
+      "IMD0822",
+      "IMD0920",
+      "IMD1004",
+      "IMD1012",
+      "IMD1312",
+      "IMD1317"
+    ]
+  },
+  {
+    "id": "prof_8a2fcce3208b12bf",
+    "nome": "Anne Magály de Paula Canuto",
+    "disciplinas": [
+      "IMD1112"
+    ]
+  },
+  {
+    "id": "prof_ec4e8434fb7866e6",
+    "nome": "Antônio Igor Silva de Oliveira",
+    "disciplinas": [
+      "IMD0024",
+      "IMD1001",
+      "IMD1003"
+    ]
+  },
+  {
+    "id": "prof_0e1b132330b71595",
+    "nome": "Apuena Vieira Gomes",
+    "disciplinas": [
+      "IMD0530",
+      "IMD1004"
+    ]
+  },
+  {
+    "id": "prof_6b2b5db5197a8490",
+    "nome": "Cecília Reis Englander Lustosa",
+    "disciplinas": [
+      "IMD0038",
+      "IMD1001"
+    ]
+  },
+  {
+    "id": "prof_1b48640c4c3873d6",
+    "nome": "Cesar Renno Costa",
+    "disciplinas": [
+      "IMD0029",
+      "IMD0030"
+    ]
+  },
+  {
+    "id": "prof_fc6e738575ec27f7",
+    "nome": "Charles Andryê Galvão Madeira",
+    "disciplinas": [
+      "IMD0521",
+      "IMD0522",
+      "IMD1004"
+    ]
+  },
+  {
+    "id": "prof_ce764d45c338745b",
+    "nome": "Daniel Lopes Martins",
+    "disciplinas": [
+      "IMD0029",
+      "IMD0293",
+      "IMD0904",
+      "IMD3002"
+    ]
+  },
+  {
+    "id": "prof_940dd0eac35ff32a",
+    "nome": "Daniel Sabino Amorim De Araujo",
+    "disciplinas": [
+      "IMD1004",
+      "IMD1012",
+      "IMD1151",
+      "IMD3002",
+      "IMD3003"
+    ]
+  },
+  {
+    "id": "prof_b0bb2d7c228cb7b3",
+    "nome": "Danilo Curvelo de Souza",
+    "disciplinas": [
+      "IMD0043"
+    ]
+  },
+  {
+    "id": "prof_d498a9e95dcaa85a",
+    "nome": "Eduardo Henrique da Silva Aranha",
+    "disciplinas": [
+      "DIM0345",
+      "DIM0501",
+      "DIM0507",
+      "DIM0512",
+      "DIM0514",
+      "DIM0518",
+      "DIM0520",
+      "DIM0531",
+      "IMD1004"
+    ]
+  },
+  {
+    "id": "prof_32d2c04969f1f712",
+    "nome": "Eduardo Nogueira Cunha",
+    "disciplinas": [
+      "IMD1012"
+    ]
+  },
+  {
+    "id": "prof_27ab369b40181745",
+    "nome": "Eiji Adachi Medeiros Barbosa",
+    "disciplinas": [
+      "DIM0507",
+      "DIM0510",
+      "IMD0029"
+    ]
+  },
+  {
+    "id": "prof_58e8c0b6fbfaed95",
+    "nome": "Eugênio Paccelli Aguiar Freire",
+    "disciplinas": [
+      "IMD0020",
+      "IMD0501",
+      "IMD0504",
+      "IMD0524"
+    ]
+  },
+  {
+    "id": "prof_200e439c00c02c2c",
+    "nome": "Everton Ranielly De Sousa Cavalcante",
+    "disciplinas": [
+      "DIM0124",
+      "DIM0441",
+      "DIM0501",
+      "DIM0514",
+      "DIM0540",
+      "DIM0547",
+      "DIM0550",
+      "DIM0590",
+      "DIM0612",
+      "DIM0614",
+      "IMD0030",
+      "IMD0410"
+    ]
+  },
+  {
+    "id": "prof_fe992450dd06f8c2",
+    "nome": "Fernanda de Araujo Miranda Tasso Salmoria",
+    "disciplinas": [
+      "IMD0907"
+    ]
+  },
+  {
+    "id": "prof_68a63dce21ae216b",
+    "nome": "Flávia Mauricia Pereira de Carvalho Dias",
+    "disciplinas": [
+      "IMD0017"
+    ]
+  },
+  {
+    "id": "prof_8a60b50b71449ba5",
+    "nome": "Francimar Carlos de Macedo",
+    "disciplinas": [
+      "IMD1012"
+    ]
+  },
+  {
+    "id": "prof_1056350dff230f2a",
+    "nome": "Francisco Neto Lima de Souza",
+    "disciplinas": [
+      "IMD0028"
+    ]
+  },
+  {
+    "id": "prof_e395234afec7793b",
+    "nome": "Frederico Araújo da Silva Lopes",
+    "disciplinas": [
+      "DIM0501"
+    ]
+  },
+  {
+    "id": "prof_a2a4d65f6ea10902",
+    "nome": "Gláucio Bezerra Brandão",
+    "disciplinas": []
+  },
+  {
+    "id": "prof_83101f907f5ee22b",
+    "nome": "Gustavo Bezerra Paz Leitão",
+    "disciplinas": [
+      "DIM0116",
+      "IMD0409",
+      "IMD1012",
+      "IMD1130"
+    ]
+  },
+  {
+    "id": "prof_5a75e4a5fb26a533",
+    "nome": "Heitor Medeiros Florencio",
+    "disciplinas": [
+      "IMD0296",
+      "IMD0902"
+    ]
+  },
+  {
+    "id": "prof_27834ec7378b4637",
+    "nome": "Irineu Lopes Palhares Júnior",
+    "disciplinas": [
+      "IMD1001"
+    ]
+  },
+  {
+    "id": "prof_09a6f0ff2b812772",
+    "nome": "Iris Linhares Pimenta",
+    "disciplinas": [
+      "IMD0405",
+      "IMD0411",
+      "IMD1301",
+      "IMD1303",
+      "IMD1306",
+      "IMD1320"
+    ]
+  },
+  {
+    "id": "prof_b40fa0fe18cdc622",
+    "nome": "Isabel Dillmann Nunes",
+    "disciplinas": [
+      "IMD0020",
+      "IMD0503",
+      "IMD0525",
+      "IMD1004"
+    ]
+  },
+  {
+    "id": "prof_d0e528e253b06685",
+    "nome": "Ismenia Blavatsky de Magalhães",
+    "disciplinas": [
+      "IMD0029",
+      "IMD0033",
+      "IMD0511",
+      "IMD1002",
+      "IMD1112",
+      "IMD1113",
+      "IMD1154"
+    ]
+  },
+  {
+    "id": "prof_651847ec44f1a06e",
+    "nome": "Itamir de Morais Barroca Filho",
+    "disciplinas": [
+      "DIM0515",
+      "DIM0524",
+      "DIM0547",
+      "IMD0040",
+      "IMD0404",
+      "IMD0409",
+      "IMD0410",
+      "IMD0509"
+    ]
+  },
+  {
+    "id": "prof_feab39881a68c8ed",
+    "nome": "Jair Cavalcanti Leite",
+    "disciplinas": [
+      "DIM0340",
+      "DIM0508",
+      "DIM0514",
+      "DIM0546"
+    ]
+  },
+  {
+    "id": "prof_2a9f462ec1c3bc48",
+    "nome": "Jean Mário Moreira de Lima",
+    "disciplinas": [
+      "DIM0524",
+      "DIM0547",
+      "IMD0404",
+      "IMD0409",
+      "IMD0509"
+    ]
+  },
+  {
+    "id": "prof_16fff4e1555da912",
+    "nome": "Jerffeson Gomes Dutra",
+    "disciplinas": [
+      "IMD1004"
+    ]
+  },
+  {
+    "id": "prof_81c3d0ea7a5046c7",
+    "nome": "Jorge Estefano de Santana Souza",
+    "disciplinas": [
+      "DIM0117",
+      "IMD0029",
+      "IMD0039",
+      "IMD0103",
+      "IMD0260",
+      "IMD0602",
+      "IMD0605",
+      "IMD0606"
+    ]
+  },
+  {
+    "id": "prof_d31c7d59ea46866c",
+    "nome": "João Anisio Marinho da Nobrega",
+    "disciplinas": [
+      "IMD0039",
+      "IMD0040",
+      "IMD0280",
+      "IMD0521",
+      "IMD0522",
+      "IMD0801",
+      "IMD0802",
+      "IMD0803",
+      "IMD0811"
+    ]
+  },
+  {
+    "id": "prof_de4d2dfeb906a8b0",
+    "nome": "João Carlos Xavier Junior",
+    "disciplinas": [
+      "DIM0116",
+      "DIM0416",
+      "DIM0613",
+      "IMD0029",
+      "IMD0040",
+      "IMD0401",
+      "IMD0403"
+    ]
+  },
+  {
+    "id": "prof_76365609fad7381e",
+    "nome": "Julio Cesar Paulino de Melo",
+    "disciplinas": [
+      "IMD1012"
+    ]
+  },
+  {
+    "id": "prof_bd7674757ac851ee",
+    "nome": "Leandro Ibiapina Bevilaqua",
+    "disciplinas": []
+  },
+  {
+    "id": "prof_30e3e88b2ad8f8dc",
+    "nome": "Leonardo César Teonácio Bezerra",
+    "disciplinas": [
+      "IMD0029",
+      "IMD0030",
+      "IMD0039",
+      "IMD0040",
+      "IMD0905",
+      "IMD1004",
+      "IMD1151"
+    ]
+  },
+  {
+    "id": "prof_2d59d2b569cef81d",
+    "nome": "Lorena Azevedo de Sousa",
+    "disciplinas": [
+      "IMD0018",
+      "IMD0212"
+    ]
+  },
+  {
+    "id": "prof_c488e405423c8590",
+    "nome": "Lucélio Dantas de Aquino",
+    "disciplinas": [
+      "IMD0017",
+      "IMD0027"
+    ]
+  },
+  {
+    "id": "prof_5ea20513c5628104",
+    "nome": "Marcel Vinicius Medeiros Oliveira",
+    "disciplinas": [
+      "IMD0401"
+    ]
+  },
+  {
+    "id": "prof_008863700b05a398",
+    "nome": "Marcia Jacyntha Nunes Rodrigues Lucena",
+    "disciplinas": [
+      "IMD0401"
+    ]
+  },
+  {
+    "id": "prof_88113eddbf1738c6",
+    "nome": "Marconi Camara Rodrigues",
+    "disciplinas": []
+  },
+  {
+    "id": "prof_92f625948bedaf0c",
+    "nome": "Maxwell Gomes da Silva",
+    "disciplinas": [
+      "IMD0024",
+      "IMD0034",
+      "IMD0038",
+      "IMD1002",
+      "IMD1003"
+    ]
+  },
+  {
+    "id": "prof_828f37b1576ce567",
+    "nome": "Muller Moreira Souza Lopes",
+    "disciplinas": [
+      "IMD0024",
+      "IMD0028",
+      "IMD0034",
+      "IMD1001",
+      "IMD1002"
+    ]
+  },
+  {
+    "id": "prof_7fd1867c01a0607f",
+    "nome": "Patrick Cesar Alves Terrematte",
+    "disciplinas": [
+      "IMD0019",
+      "IMD0028",
+      "IMD0030",
+      "IMD0038",
+      "IMD1003",
+      "IMD1114",
+      "IMD1123",
+      "IMD1155"
+    ]
+  },
+  {
+    "id": "prof_c4d039f8a29d6737",
+    "nome": "Paulo Roberto Beltrão Maia",
+    "disciplinas": [
+      "IMD0024",
+      "IMD1002"
+    ]
+  },
+  {
+    "id": "prof_1f7c84c4b35cb177",
+    "nome": "Rafael Beserra Gomes",
+    "disciplinas": [
+      "DIM0410"
+    ]
+  },
+  {
+    "id": "prof_54f9d9d1145d4b6b",
+    "nome": "Rafaela Horacina Silva Rocha Soares",
+    "disciplinas": [
+      "IMD0033",
+      "IMD1001",
+      "IMD1002"
+    ]
+  },
+  {
+    "id": "prof_fced7b81ad199658",
+    "nome": "Ramon dos Reis Fontes",
+    "disciplinas": [
+      "DIM0438",
+      "IMD0030",
+      "IMD0043",
+      "IMD0105",
+      "IMD0416",
+      "IMD0509",
+      "IMD0703",
+      "IMD0907"
+    ]
+  },
+  {
+    "id": "prof_511705fb5e9d2963",
+    "nome": "Rodrigo Juliani Siqueira Dalmolin",
+    "disciplinas": [
+      "DBQ0044",
+      "DBQ0047",
+      "DBQ0048"
+    ]
+  },
+  {
+    "id": "prof_0f20470b3ff421ae",
+    "nome": "Samyr Silva Bezerra Jácome",
+    "disciplinas": [
+      "IMD0024",
+      "IMD0034",
+      "IMD1002"
+    ]
+  },
+  {
+    "id": "prof_2c7118eb5c3dfc5d",
+    "nome": "Selan Rodrigues dos Santos",
+    "disciplinas": [
+      "IMD0029"
+    ]
+  },
+  {
+    "id": "prof_4462c27406ee56c7",
+    "nome": "Silvan Ferreira da Silva Junior",
+    "disciplinas": [
+      "IMD3003"
+    ]
+  },
+  {
+    "id": "prof_81b099ba2946455a",
+    "nome": "Silvio Jose Bezerra",
+    "disciplinas": [
+      "MAT0345"
+    ]
+  },
+  {
+    "id": "prof_231dae30ea81c331",
+    "nome": "Sérgio Queiroz de Medeiros",
+    "disciplinas": [
+      "DIM0410"
+    ]
+  },
+  {
+    "id": "prof_eac4755f3fbb3f7c",
+    "nome": "Tetsu Sakamoto",
+    "disciplinas": [
+      "IMD0033",
+      "IMD0601",
+      "IMD0602",
+      "IMD0605",
+      "IMD0611",
+      "IMD1113",
+      "IMD1151"
+    ]
+  },
+  {
+    "id": "prof_b0874fac2961471c",
+    "nome": "Wellington Silva",
+    "disciplinas": [
+      "IMD0043"
+    ]
+  },
+  {
+    "id": "prof_3c46282f471db850",
+    "nome": "Wesley Canedo De Souza Junior",
+    "disciplinas": [
+      "IMD1307"
+    ]
+  },
+  {
+    "id": "prof_9786764d6bbf552f",
+    "nome": "William Brenno Dos Santos Oliveira",
+    "disciplinas": [
+      "IMD0017",
+      "IMD0020",
+      "IMD0027"
+    ]
+  }
+]
